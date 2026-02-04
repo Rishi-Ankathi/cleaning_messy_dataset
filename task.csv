@@ -1,0 +1,1001 @@
+,user_id,age,salary,department,join_date,city,performance_score,experience_years,is_active
+0,user_0,-5,₹50000,HR,2020/12/01,DELHI,3,five,True
+1,U1001,30,45000,Finance,15/02/2021,Delhi,3,1,yes
+2,U1002,30,25000,HR,,Delhi,excellent,10,False
+3,,unknown,,HR,invalid,Hyderabad,excellent,5,yes
+4,,,120000.75,IT,,DELHI,,-1,False
+5,user_5,,25000,IT,invalid,,3,0,no
+6,,45,25000,,invalid,mumbai,5,,
+7,,45,45000,,invalid,Delhi,3,,yes
+8,user_8,,,HR,invalid,mumbai,3,-1,yes
+9,U1009,200,,IT,,Bangalore,poor,1,False
+10,U1010,45,78000,Sales,,mumbai,excellent,5,False
+11,user_11,18,120000.75,Finance,invalid,Mumbai,,,
+12,,60,45000,IT,invalid,,3,5,no
+13,,-5,25000,HR,2020/12/01,Mumbai,4,10,
+14,,,78000,HR,2022-01-15,DELHI,,1,
+15,,45,,it ,2022-01-15,Hyderabad,4,,True
+16,U1016,25,45000,Finance,2020/12/01,DELHI,4,1,yes
+17,,25,120000.75,IT,,mumbai,1,3,yes
+18,,-5,,it ,2020/12/01,Mumbai,1,5,True
+19,,30,,Finance,invalid,,4,1,True
+20,,30,,IT,invalid,,2,-1,True
+21,,45,45000,HR,15/02/2021,Delhi,1,-1,True
+22,,18,₹50000,it ,invalid,Bangalore,poor,1,True
+23,U1023,60,78000,Sales,invalid,Hyderabad,,0,False
+24,,25,120000.75,Sales,,Mumbai,2,5,yes
+25,,unknown,45000,HR,2020/12/01,DELHI,excellent,five,
+26,,-5,,HR,2022-01-15,Hyderabad,1,-1,yes
+27,,,25000,HR,2020/12/01,Bangalore,2,0,yes
+28,user_28,unknown,₹50000,it ,,DELHI,poor,3,yes
+29,user_29,25,25000,HR,2020/12/01,DELHI,poor,3,yes
+30,U1030,200,45000,IT,2022-01-15,DELHI,3,five,yes
+31,U1031,18,25000,Finance,invalid,Hyderabad,poor,,False
+32,,,25000,HR,,,2,10,True
+33,,,25000,HR,15/02/2021,Mumbai,,5,True
+34,,200,,Sales,invalid,Delhi,2,,no
+35,U1035,18,45000,Sales,,Bangalore,,3,no
+36,U1036,200,₹50000,IT,invalid,Bangalore,3,,no
+37,U1037,unknown,25000,it ,2020/12/01,Bangalore,poor,1,yes
+38,,60,120000.75,it ,,,2,,False
+39,U1039,200,78000,,2022-01-15,DELHI,1,1,
+40,,unknown,,HR,2022-01-15,Hyderabad,excellent,,False
+41,U1041,18,120000.75,IT,2020/12/01,Mumbai,poor,-1,
+42,,60,45000,Sales,invalid,Mumbai,5,five,True
+43,,,,IT,,Delhi,poor,3,yes
+44,user_44,,45000,HR,2022-01-15,Mumbai,excellent,,yes
+45,U1045,-5,45000,IT,15/02/2021,Mumbai,2,0,yes
+46,,-5,,Sales,,DELHI,2,,no
+47,,unknown,78000,it ,2022-01-15,,excellent,3,no
+48,user_48,45,78000,HR,invalid,Delhi,4,1,True
+49,U1049,30,₹50000,HR,,,excellent,,yes
+50,U1050,200,₹50000,,,,3,1,no
+51,,18,25000,IT,2020/12/01,Hyderabad,4,10,yes
+52,,200,120000.75,Finance,2020/12/01,mumbai,poor,0,yes
+53,user_53,45,25000,,15/02/2021,Delhi,,3,False
+54,user_54,200,120000.75,,2022-01-15,DELHI,4,-1,
+55,user_55,200,120000.75,HR,15/02/2021,Hyderabad,1,0,yes
+56,U1056,18,,Finance,invalid,mumbai,1,10,no
+57,,60,,,2020/12/01,mumbai,,3,False
+58,user_58,-5,,Sales,2022-01-15,Mumbai,2,10,yes
+59,,30,25000,,2022-01-15,Mumbai,3,five,
+60,U1060,45,₹50000,HR,invalid,DELHI,1,,False
+61,user_61,25,₹50000,Finance,2020/12/01,mumbai,3,10,yes
+62,U1062,45,45000,it ,,DELHI,1,3,no
+63,,-5,₹50000,IT,2020/12/01,DELHI,poor,0,
+64,user_64,,78000,HR,,Delhi,excellent,0,yes
+65,user_65,,,HR,,mumbai,poor,3,
+66,user_66,45,,it ,15/02/2021,mumbai,excellent,10,yes
+67,,200,,HR,invalid,,excellent,-1,False
+68,,-5,,IT,invalid,Delhi,4,-1,no
+69,,200,45000,IT,2020/12/01,Bangalore,1,10,False
+70,,200,78000,HR,invalid,Bangalore,excellent,five,True
+71,user_71,60,120000.75,IT,2022-01-15,Bangalore,1,3,
+72,,,,Sales,invalid,Hyderabad,,10,yes
+73,U1073,45,45000,IT,invalid,Hyderabad,poor,1,yes
+74,,200,,Sales,,Hyderabad,5,3,False
+75,user_75,18,,IT,2020/12/01,Hyderabad,1,5,True
+76,,45,₹50000,Sales,,,5,-1,True
+77,U1077,,,HR,,Bangalore,1,3,no
+78,U1078,200,45000,HR,,Bangalore,,1,True
+79,U1079,-5,₹50000,IT,invalid,Mumbai,excellent,1,False
+80,U1080,-5,,HR,2022-01-15,Mumbai,4,1,no
+81,,-5,45000,HR,2022-01-15,Delhi,poor,0,no
+82,,45,₹50000,,,Bangalore,2,0,yes
+83,user_83,unknown,25000,HR,2022-01-15,Delhi,5,-1,no
+84,user_84,30,25000,HR,15/02/2021,Delhi,5,3,False
+85,U1085,unknown,,IT,2020/12/01,Delhi,3,10,
+86,,18,,Finance,2022-01-15,Hyderabad,2,10,False
+87,user_87,30,45000,,2022-01-15,DELHI,2,five,False
+88,U1088,,,,invalid,mumbai,4,5,no
+89,,18,45000,Finance,,,excellent,5,False
+90,,unknown,₹50000,HR,invalid,Hyderabad,excellent,five,False
+91,,,,it ,2020/12/01,DELHI,4,0,False
+92,,18,₹50000,Sales,invalid,Bangalore,,5,no
+93,,30,120000.75,,,,5,,no
+94,user_94,18,₹50000,it ,2022-01-15,mumbai,4,3,
+95,,-5,120000.75,,2022-01-15,Hyderabad,5,5,
+96,,200,₹50000,it ,15/02/2021,Delhi,poor,,False
+97,user_97,unknown,,Finance,15/02/2021,Hyderabad,,10,False
+98,U1098,,78000,IT,invalid,Delhi,poor,0,False
+99,,45,,HR,2020/12/01,Bangalore,5,-1,False
+100,,25,45000,HR,invalid,Hyderabad,2,1,yes
+101,U1101,60,78000,Sales,,mumbai,1,3,yes
+102,,60,₹50000,HR,2020/12/01,mumbai,3,0,True
+103,,-5,25000,Finance,2022-01-15,mumbai,1,five,True
+104,user_104,25,25000,IT,2020/12/01,DELHI,3,5,
+105,user_105,,₹50000,Finance,,DELHI,excellent,five,False
+106,,25,78000,HR,2022-01-15,Bangalore,,10,no
+107,U1107,18,₹50000,it ,15/02/2021,Mumbai,poor,5,no
+108,,-5,25000,IT,,DELHI,2,0,
+109,,18,,Finance,15/02/2021,mumbai,5,3,yes
+110,U1110,18,120000.75,Sales,invalid,mumbai,4,five,no
+111,,18,,Sales,2020/12/01,mumbai,excellent,1,yes
+112,,-5,,IT,2022-01-15,mumbai,4,10,True
+113,,unknown,,HR,15/02/2021,DELHI,2,3,True
+114,,unknown,45000,,2020/12/01,mumbai,5,5,True
+115,,-5,78000,it ,2022-01-15,,poor,3,no
+116,U1116,-5,,Finance,2022-01-15,Bangalore,,10,no
+117,,60,,,,Mumbai,excellent,0,True
+118,U1118,,,,2020/12/01,,5,-1,no
+119,,30,78000,,15/02/2021,mumbai,1,,
+120,,-5,78000,it ,15/02/2021,Mumbai,4,10,False
+121,user_121,-5,,Finance,15/02/2021,Delhi,2,1,no
+122,U1122,,₹50000,IT,invalid,,2,3,True
+123,user_123,unknown,120000.75,IT,,Mumbai,5,5,no
+124,U1124,30,78000,,2022-01-15,Bangalore,3,5,
+125,,18,25000,it ,2022-01-15,Mumbai,excellent,1,
+126,U1126,18,₹50000,HR,invalid,Mumbai,,3,True
+127,,unknown,78000,HR,2022-01-15,,5,-1,
+128,,200,,Finance,invalid,Hyderabad,1,-1,False
+129,U1129,18,,Finance,15/02/2021,Bangalore,1,five,True
+130,,18,120000.75,,15/02/2021,Bangalore,excellent,5,True
+131,,,25000,IT,invalid,Mumbai,2,five,no
+132,U1132,unknown,78000,,2022-01-15,Mumbai,4,10,yes
+133,,45,₹50000,HR,2022-01-15,,,-1,True
+134,,45,,Sales,2020/12/01,,poor,-1,
+135,,,78000,HR,2020/12/01,Delhi,3,-1,
+136,,25,78000,IT,invalid,mumbai,1,-1,yes
+137,,45,120000.75,Sales,2022-01-15,Hyderabad,1,-1,False
+138,U1138,60,120000.75,IT,invalid,Mumbai,3,five,
+139,,200,,Sales,2022-01-15,mumbai,5,10,yes
+140,,30,₹50000,IT,2022-01-15,DELHI,,10,
+141,,unknown,,Sales,2020/12/01,,1,,False
+142,U1142,45,45000,,2020/12/01,Delhi,1,3,True
+143,,25,₹50000,,2022-01-15,,4,5,False
+144,user_144,-5,₹50000,,2020/12/01,DELHI,excellent,,
+145,user_145,200,₹50000,Sales,2020/12/01,Bangalore,5,3,False
+146,user_146,200,120000.75,Finance,2020/12/01,Delhi,5,-1,yes
+147,,-5,78000,HR,2022-01-15,,4,,no
+148,,30,120000.75,Finance,,Delhi,3,3,
+149,U1149,25,78000,IT,15/02/2021,mumbai,5,0,yes
+150,,18,,,15/02/2021,Delhi,4,-1,True
+151,user_151,60,,Sales,2022-01-15,Bangalore,3,0,True
+152,U1152,,78000,it ,2022-01-15,Delhi,1,3,False
+153,,200,₹50000,IT,,Hyderabad,3,5,False
+154,,25,,it ,,Delhi,4,-1,
+155,,60,₹50000,it ,2020/12/01,Mumbai,excellent,1,yes
+156,,30,78000,HR,invalid,Delhi,4,1,True
+157,,unknown,25000,Finance,invalid,Delhi,3,,True
+158,,200,,HR,invalid,Mumbai,,5,no
+159,,45,45000,IT,invalid,DELHI,excellent,,no
+160,user_160,unknown,45000,HR,15/02/2021,mumbai,2,3,
+161,user_161,-5,,,,Mumbai,poor,5,
+162,U1162,,,,15/02/2021,Delhi,1,-1,no
+163,,25,,Sales,2020/12/01,DELHI,,10,no
+164,user_164,-5,78000,Sales,,DELHI,1,0,False
+165,user_165,18,,HR,invalid,Bangalore,3,,no
+166,user_166,60,120000.75,IT,2020/12/01,,excellent,-1,False
+167,U1167,-5,78000,IT,invalid,Hyderabad,5,,True
+168,,60,120000.75,HR,2022-01-15,mumbai,1,10,
+169,,unknown,,IT,2022-01-15,Bangalore,2,1,True
+170,user_170,unknown,45000,HR,invalid,,excellent,five,yes
+171,,unknown,78000,HR,15/02/2021,Bangalore,5,0,no
+172,,60,25000,HR,2022-01-15,mumbai,4,1,
+173,,200,78000,,2020/12/01,mumbai,poor,,no
+174,user_174,60,45000,IT,,Mumbai,poor,10,yes
+175,,,,IT,,mumbai,excellent,,yes
+176,,25,78000,IT,invalid,Bangalore,4,,no
+177,U1177,30,120000.75,,invalid,Mumbai,1,1,False
+178,,18,,it ,invalid,mumbai,1,five,True
+179,,60,,IT,2020/12/01,Mumbai,5,,True
+180,,45,₹50000,HR,invalid,mumbai,4,3,yes
+181,,30,,IT,2020/12/01,Mumbai,2,10,
+182,U1182,-5,120000.75,,,Hyderabad,,3,
+183,,45,120000.75,,2020/12/01,Mumbai,excellent,3,True
+184,user_184,45,₹50000,HR,,,poor,-1,no
+185,,25,,Finance,2020/12/01,Delhi,poor,five,
+186,,200,₹50000,IT,15/02/2021,DELHI,3,5,False
+187,,45,45000,,,,2,,yes
+188,,25,78000,Sales,15/02/2021,Bangalore,excellent,-1,
+189,,,25000,Sales,2022-01-15,Hyderabad,,3,no
+190,user_190,60,,IT,2020/12/01,DELHI,excellent,0,False
+191,,25,,Finance,15/02/2021,mumbai,excellent,3,False
+192,user_192,-5,45000,Sales,2020/12/01,Hyderabad,2,1,no
+193,,18,25000,HR,invalid,,poor,-1,True
+194,,-5,,it ,,Delhi,4,5,True
+195,U1195,unknown,,Finance,2020/12/01,Delhi,,3,
+196,,25,₹50000,HR,,,poor,3,yes
+197,user_197,45,,IT,2022-01-15,,,0,no
+198,user_198,45,120000.75,,invalid,DELHI,1,,yes
+199,U1199,-5,25000,HR,15/02/2021,Bangalore,4,five,False
+200,user_200,unknown,25000,HR,2022-01-15,mumbai,3,10,True
+201,,60,25000,Sales,invalid,DELHI,,five,
+202,,60,45000,HR,,,5,0,False
+203,U1203,-5,25000,HR,2020/12/01,DELHI,excellent,-1,yes
+204,U1204,,78000,HR,15/02/2021,mumbai,3,five,no
+205,user_205,30,45000,Finance,2020/12/01,Delhi,4,5,no
+206,U1206,-5,₹50000,HR,2020/12/01,Bangalore,1,five,True
+207,,30,,Finance,invalid,Delhi,1,10,yes
+208,,18,120000.75,,2022-01-15,Mumbai,2,-1,
+209,user_209,200,,HR,2022-01-15,Delhi,excellent,0,True
+210,,-5,120000.75,IT,invalid,Bangalore,4,10,yes
+211,U1211,30,,Sales,2020/12/01,Delhi,2,3,True
+212,U1212,-5,78000,,2022-01-15,Bangalore,2,10,
+213,,18,45000,Finance,2022-01-15,Mumbai,4,0,
+214,,25,78000,Sales,2020/12/01,Delhi,5,five,
+215,,-5,,HR,2020/12/01,Hyderabad,poor,1,yes
+216,user_216,18,78000,Finance,2022-01-15,Delhi,poor,,yes
+217,,18,78000,HR,invalid,mumbai,2,,yes
+218,user_218,25,120000.75,,,Mumbai,poor,-1,False
+219,,60,25000,it ,invalid,,1,10,no
+220,user_220,30,₹50000,Finance,2022-01-15,Bangalore,excellent,five,
+221,U1221,-5,,IT,invalid,Delhi,excellent,1,False
+222,,18,120000.75,IT,invalid,,2,0,
+223,,-5,,,2020/12/01,Delhi,poor,1,False
+224,,unknown,120000.75,IT,2020/12/01,DELHI,3,1,False
+225,user_225,-5,78000,it ,15/02/2021,DELHI,2,3,no
+226,,unknown,25000,it ,,DELHI,excellent,10,no
+227,,200,,IT,15/02/2021,Hyderabad,2,-1,no
+228,,18,₹50000,HR,,Bangalore,1,0,
+229,U1229,200,120000.75,HR,2020/12/01,mumbai,,0,yes
+230,U1230,45,45000,HR,2022-01-15,DELHI,2,10,True
+231,U1231,30,45000,Finance,2022-01-15,,4,five,False
+232,U1232,18,₹50000,,2022-01-15,Hyderabad,excellent,1,True
+233,user_233,18,78000,,2022-01-15,Bangalore,4,five,
+234,,200,,Finance,2022-01-15,Hyderabad,poor,,True
+235,U1235,unknown,,,2020/12/01,Bangalore,2,5,
+236,U1236,unknown,,it ,2022-01-15,Hyderabad,excellent,5,True
+237,,200,,IT,,Delhi,2,-1,
+238,,45,25000,Sales,,mumbai,3,0,yes
+239,user_239,25,25000,,,,5,1,False
+240,,30,120000.75,,15/02/2021,mumbai,2,,yes
+241,user_241,60,120000.75,HR,invalid,,2,-1,
+242,U1242,18,25000,Finance,2020/12/01,Delhi,1,1,yes
+243,,60,,HR,2020/12/01,Bangalore,2,,False
+244,user_244,unknown,,Sales,2020/12/01,Bangalore,5,3,False
+245,,unknown,₹50000,,2022-01-15,Hyderabad,2,1,False
+246,user_246,30,,Finance,,Delhi,5,,no
+247,U1247,18,120000.75,Sales,15/02/2021,mumbai,5,10,yes
+248,,60,₹50000,Sales,15/02/2021,Bangalore,5,3,
+249,user_249,unknown,78000,Sales,15/02/2021,Hyderabad,poor,five,True
+250,U1250,200,120000.75,Finance,invalid,mumbai,5,-1,False
+251,,200,,HR,invalid,,poor,-1,False
+252,,45,₹50000,IT,2022-01-15,Mumbai,excellent,3,False
+253,U1253,,,it ,2020/12/01,Bangalore,excellent,3,yes
+254,user_254,60,,HR,2020/12/01,Hyderabad,excellent,10,yes
+255,,200,120000.75,IT,,mumbai,2,3,True
+256,,60,78000,Sales,,Delhi,3,five,
+257,,45,25000,,15/02/2021,Mumbai,excellent,3,False
+258,user_258,,45000,Sales,2020/12/01,Bangalore,5,5,False
+259,,30,25000,Finance,15/02/2021,Bangalore,5,5,False
+260,user_260,18,78000,Sales,2020/12/01,mumbai,2,0,yes
+261,user_261,200,45000,Finance,2020/12/01,Bangalore,poor,3,
+262,user_262,60,25000,IT,invalid,Bangalore,5,3,no
+263,,,,,2022-01-15,Hyderabad,5,3,False
+264,,45,25000,,15/02/2021,mumbai,3,3,False
+265,user_265,,45000,Finance,2020/12/01,mumbai,2,3,True
+266,,45,78000,Sales,2020/12/01,Mumbai,1,1,no
+267,U1267,30,78000,it ,invalid,,2,10,no
+268,user_268,,120000.75,Sales,,Hyderabad,2,,True
+269,user_269,18,,IT,2022-01-15,Hyderabad,3,1,True
+270,,,₹50000,Finance,2020/12/01,Mumbai,excellent,3,True
+271,U1271,25,₹50000,Sales,2020/12/01,DELHI,5,1,True
+272,user_272,60,,Finance,2020/12/01,mumbai,excellent,1,True
+273,U1273,60,78000,Finance,15/02/2021,mumbai,4,5,no
+274,user_274,30,120000.75,it ,invalid,Hyderabad,4,5,
+275,user_275,60,,HR,2020/12/01,Mumbai,5,5,no
+276,U1276,18,78000,,2022-01-15,Bangalore,1,,yes
+277,,60,₹50000,Sales,invalid,Bangalore,poor,1,no
+278,,unknown,120000.75,IT,,Bangalore,3,five,no
+279,U1279,45,45000,HR,,Mumbai,5,,
+280,U1280,18,78000,HR,invalid,Delhi,,,
+281,user_281,60,78000,IT,2020/12/01,Mumbai,5,,True
+282,user_282,unknown,45000,,,Hyderabad,5,3,
+283,,45,45000,HR,invalid,DELHI,2,five,False
+284,,,78000,HR,,Hyderabad,1,0,True
+285,user_285,25,,Sales,invalid,Delhi,poor,-1,True
+286,U1286,200,25000,,2022-01-15,Delhi,2,-1,no
+287,,-5,,it ,,Bangalore,excellent,5,False
+288,user_288,unknown,120000.75,Sales,2022-01-15,Delhi,1,10,True
+289,user_289,200,120000.75,it ,,,3,,True
+290,,unknown,₹50000,it ,,Mumbai,4,1,
+291,,18,25000,HR,15/02/2021,DELHI,5,1,no
+292,,unknown,,Finance,,Delhi,5,5,no
+293,,30,25000,HR,invalid,mumbai,4,,yes
+294,,,120000.75,,invalid,DELHI,4,five,no
+295,U1295,18,120000.75,it ,invalid,Bangalore,1,3,yes
+296,user_296,30,78000,IT,2022-01-15,Bangalore,4,five,True
+297,,18,25000,Sales,2020/12/01,Mumbai,poor,5,False
+298,,,,HR,2020/12/01,Bangalore,1,10,True
+299,,18,120000.75,,,DELHI,poor,-1,False
+300,,-5,,Sales,,Delhi,5,10,
+301,,18,45000,it ,2022-01-15,DELHI,poor,3,no
+302,,-5,25000,it ,15/02/2021,,3,,no
+303,U1303,-5,,Finance,15/02/2021,mumbai,poor,0,no
+304,U1304,-5,,,2022-01-15,,5,0,
+305,,-5,45000,it ,15/02/2021,mumbai,4,0,False
+306,,60,,it ,invalid,mumbai,2,10,
+307,,-5,45000,IT,invalid,Delhi,poor,1,yes
+308,user_308,45,,it ,,Mumbai,2,3,no
+309,,18,120000.75,HR,15/02/2021,Mumbai,,3,False
+310,,200,45000,HR,15/02/2021,Bangalore,5,,yes
+311,U1311,200,25000,Sales,invalid,mumbai,poor,five,
+312,,unknown,45000,Finance,2020/12/01,mumbai,poor,3,yes
+313,,18,45000,Sales,invalid,Mumbai,,10,no
+314,,200,,Finance,2020/12/01,DELHI,1,0,True
+315,U1315,unknown,,,,mumbai,poor,,True
+316,,60,,Finance,,mumbai,5,10,False
+317,U1317,-5,,HR,,Bangalore,3,0,no
+318,U1318,-5,,Finance,invalid,Delhi,excellent,,True
+319,,45,,HR,,,2,five,False
+320,,30,78000,,2020/12/01,Mumbai,excellent,5,no
+321,U1321,60,₹50000,HR,15/02/2021,Bangalore,4,,True
+322,,unknown,120000.75,Finance,invalid,mumbai,1,0,no
+323,,-5,,Finance,,mumbai,3,five,False
+324,,25,120000.75,IT,2020/12/01,Bangalore,3,5,
+325,,60,25000,IT,15/02/2021,Hyderabad,4,3,no
+326,user_326,18,,HR,2020/12/01,Delhi,4,five,no
+327,,60,45000,Finance,invalid,Bangalore,poor,5,True
+328,,-5,₹50000,Sales,,mumbai,5,5,
+329,user_329,60,₹50000,,2022-01-15,DELHI,,,
+330,,unknown,25000,HR,invalid,Delhi,4,5,yes
+331,,45,,it ,invalid,Delhi,4,-1,
+332,U1332,,78000,HR,15/02/2021,Hyderabad,3,0,True
+333,U1333,60,120000.75,Sales,2020/12/01,Hyderabad,poor,0,
+334,,60,120000.75,Finance,15/02/2021,Bangalore,poor,-1,no
+335,user_335,-5,120000.75,HR,2020/12/01,Mumbai,excellent,5,no
+336,U1336,60,120000.75,HR,invalid,Delhi,2,0,
+337,user_337,25,45000,HR,invalid,Delhi,3,10,False
+338,,45,120000.75,,2020/12/01,Delhi,5,-1,True
+339,,60,,Sales,15/02/2021,,,3,False
+340,,,25000,HR,invalid,Bangalore,5,5,no
+341,user_341,-5,25000,Sales,15/02/2021,mumbai,4,5,yes
+342,user_342,60,,Sales,15/02/2021,Delhi,poor,-1,yes
+343,,unknown,,IT,15/02/2021,Bangalore,3,5,False
+344,U1344,-5,₹50000,IT,invalid,Mumbai,1,10,False
+345,,200,,it ,invalid,,5,five,
+346,user_346,200,25000,HR,,DELHI,2,1,
+347,U1347,30,120000.75,HR,15/02/2021,,,0,no
+348,U1348,45,25000,,15/02/2021,Hyderabad,poor,1,
+349,user_349,200,,Finance,2020/12/01,mumbai,1,five,yes
+350,U1350,60,,HR,15/02/2021,DELHI,4,10,no
+351,,45,120000.75,Sales,2020/12/01,Delhi,poor,10,yes
+352,,18,₹50000,,15/02/2021,Mumbai,poor,five,
+353,U1353,,₹50000,Finance,,Hyderabad,4,3,True
+354,,60,78000,HR,2020/12/01,DELHI,,-1,no
+355,,60,,Finance,,Mumbai,2,0,no
+356,,unknown,78000,HR,,,3,5,
+357,user_357,,,HR,2020/12/01,mumbai,2,-1,yes
+358,U1358,45,,,2020/12/01,Mumbai,2,1,no
+359,U1359,unknown,,Sales,invalid,Bangalore,excellent,-1,no
+360,U1360,18,78000,Finance,,,2,10,no
+361,user_361,-5,₹50000,Finance,2020/12/01,Hyderabad,3,0,yes
+362,,-5,45000,HR,2022-01-15,Delhi,3,five,False
+363,U1363,60,25000,Finance,15/02/2021,DELHI,3,-1,yes
+364,U1364,200,₹50000,Finance,15/02/2021,,poor,10,True
+365,,25,₹50000,HR,2022-01-15,,poor,0,yes
+366,,,₹50000,Sales,,DELHI,4,10,no
+367,user_367,unknown,120000.75,HR,,Hyderabad,4,-1,True
+368,user_368,,25000,it ,invalid,DELHI,5,1,yes
+369,user_369,,,Sales,,,,5,no
+370,user_370,18,25000,Finance,2020/12/01,,1,-1,no
+371,U1371,45,,HR,invalid,,,3,True
+372,U1372,,,it ,2020/12/01,Mumbai,5,five,True
+373,,45,45000,Finance,15/02/2021,Mumbai,,10,False
+374,,45,,IT,,Hyderabad,5,5,
+375,user_375,200,25000,HR,invalid,Bangalore,,five,
+376,user_376,200,25000,Sales,15/02/2021,Bangalore,5,five,
+377,U1377,45,45000,it ,2022-01-15,DELHI,2,5,
+378,user_378,18,78000,Sales,,DELHI,1,,False
+379,,25,25000,HR,15/02/2021,mumbai,4,,yes
+380,user_380,25,,it ,15/02/2021,,2,-1,no
+381,,45,₹50000,HR,,Mumbai,2,0,False
+382,user_382,200,25000,it ,,Delhi,3,3,no
+383,user_383,30,,Sales,invalid,mumbai,3,five,yes
+384,,60,120000.75,,2020/12/01,Delhi,poor,0,True
+385,user_385,45,,Sales,,,poor,5,True
+386,,200,,HR,2020/12/01,mumbai,,five,True
+387,,unknown,₹50000,HR,2020/12/01,Hyderabad,3,five,
+388,user_388,25,78000,,15/02/2021,Hyderabad,,0,False
+389,U1389,,,IT,15/02/2021,Hyderabad,5,3,False
+390,,200,45000,,2020/12/01,DELHI,2,0,True
+391,,60,₹50000,Finance,2020/12/01,Delhi,,0,yes
+392,user_392,25,45000,Sales,15/02/2021,Delhi,2,0,no
+393,,18,₹50000,IT,,Bangalore,poor,-1,
+394,user_394,45,,,,,4,5,yes
+395,user_395,60,45000,HR,,Bangalore,excellent,,no
+396,U1396,-5,120000.75,HR,,,poor,0,True
+397,,60,45000,HR,15/02/2021,mumbai,excellent,,
+398,,25,,Sales,2020/12/01,,2,5,no
+399,U1399,60,45000,it ,invalid,,,3,
+400,,200,78000,HR,invalid,DELHI,3,5,no
+401,,-5,45000,HR,2020/12/01,mumbai,excellent,5,no
+402,U1402,200,₹50000,it ,,Mumbai,4,5,False
+403,,,,Finance,2020/12/01,,4,5,False
+404,U1404,60,,Sales,2020/12/01,Mumbai,3,10,False
+405,,-5,120000.75,HR,invalid,DELHI,5,,no
+406,U1406,30,120000.75,HR,2020/12/01,Hyderabad,excellent,10,False
+407,,200,45000,it ,2020/12/01,,2,five,True
+408,,unknown,45000,it ,15/02/2021,Bangalore,excellent,1,True
+409,,25,₹50000,IT,2020/12/01,Hyderabad,1,-1,yes
+410,,30,25000,,invalid,Hyderabad,4,-1,False
+411,,200,,it ,15/02/2021,mumbai,2,1,yes
+412,,30,25000,Finance,15/02/2021,mumbai,4,0,yes
+413,,25,78000,IT,2020/12/01,Mumbai,1,-1,yes
+414,U1414,-5,,Finance,2020/12/01,,3,,False
+415,,25,₹50000,HR,2020/12/01,Mumbai,excellent,5,yes
+416,,60,120000.75,HR,15/02/2021,mumbai,poor,-1,yes
+417,user_417,,45000,,,mumbai,4,1,True
+418,,30,45000,HR,2020/12/01,Hyderabad,5,1,True
+419,,18,,IT,,,3,5,no
+420,,25,45000,HR,15/02/2021,,poor,,yes
+421,U1421,60,,IT,,Delhi,4,five,False
+422,user_422,18,,it ,15/02/2021,,excellent,10,True
+423,U1423,30,120000.75,Finance,,Delhi,5,1,
+424,,-5,,HR,,Mumbai,5,1,
+425,,200,45000,IT,2022-01-15,Mumbai,excellent,3,yes
+426,,25,₹50000,it ,,Bangalore,1,1,False
+427,,200,45000,Sales,2022-01-15,DELHI,excellent,3,no
+428,U1428,200,78000,it ,,Mumbai,2,3,
+429,,25,,Finance,15/02/2021,Hyderabad,5,five,False
+430,,60,₹50000,HR,,,,five,True
+431,,,,Sales,,,3,3,False
+432,,,,Sales,2022-01-15,DELHI,poor,-1,
+433,,unknown,120000.75,it ,2022-01-15,mumbai,1,,True
+434,user_434,45,,HR,15/02/2021,mumbai,4,,
+435,,,45000,HR,2020/12/01,mumbai,2,,yes
+436,user_436,-5,45000,,,Delhi,4,0,False
+437,U1437,25,₹50000,Sales,2020/12/01,Bangalore,,5,True
+438,U1438,18,,HR,15/02/2021,,1,3,yes
+439,U1439,unknown,,IT,,Bangalore,3,-1,
+440,U1440,200,120000.75,Sales,2022-01-15,Hyderabad,5,1,True
+441,user_441,,,IT,invalid,mumbai,3,five,
+442,,,45000,it ,2022-01-15,,4,10,no
+443,,18,₹50000,HR,,Bangalore,2,,yes
+444,,60,78000,HR,2022-01-15,Mumbai,3,-1,yes
+445,,45,78000,HR,2022-01-15,Bangalore,,5,
+446,,18,25000,it ,invalid,mumbai,2,-1,True
+447,user_447,60,,HR,2022-01-15,,2,3,False
+448,user_448,-5,45000,Finance,invalid,DELHI,1,5,
+449,,-5,78000,,2020/12/01,Mumbai,excellent,5,yes
+450,,200,₹50000,Sales,2022-01-15,Hyderabad,2,-1,
+451,,25,₹50000,HR,,Mumbai,3,-1,yes
+452,user_452,60,,it ,invalid,Bangalore,1,5,False
+453,,18,₹50000,HR,15/02/2021,mumbai,1,0,True
+454,,60,25000,HR,,DELHI,5,10,
+455,,,45000,Sales,invalid,DELHI,,0,
+456,,-5,45000,HR,invalid,Delhi,1,-1,True
+457,,45,120000.75,Sales,2022-01-15,Bangalore,poor,five,yes
+458,,200,,HR,15/02/2021,,5,0,yes
+459,U1459,200,,Finance,2022-01-15,Delhi,1,5,True
+460,,18,78000,Finance,2022-01-15,mumbai,poor,,False
+461,user_461,45,,it ,2020/12/01,,2,0,
+462,U1462,200,,IT,15/02/2021,Mumbai,2,five,True
+463,,30,78000,HR,2020/12/01,Bangalore,excellent,1,
+464,,200,25000,it ,2020/12/01,,3,0,no
+465,,30,₹50000,Sales,invalid,,poor,,yes
+466,U1466,-5,,IT,15/02/2021,Mumbai,3,3,yes
+467,,unknown,,IT,2022-01-15,DELHI,3,10,yes
+468,U1468,60,,HR,,,1,10,False
+469,user_469,200,78000,Sales,2022-01-15,Hyderabad,,10,yes
+470,user_470,-5,45000,IT,,Bangalore,5,0,yes
+471,,-5,,Sales,15/02/2021,Bangalore,,5,False
+472,,18,₹50000,HR,2020/12/01,mumbai,4,5,
+473,,18,45000,Sales,2020/12/01,Bangalore,4,5,
+474,,25,45000,,2020/12/01,mumbai,4,5,True
+475,,,₹50000,,15/02/2021,Hyderabad,4,five,yes
+476,,18,120000.75,it ,,mumbai,3,10,yes
+477,U1477,60,78000,Sales,invalid,Bangalore,5,3,False
+478,,60,,IT,2020/12/01,Bangalore,poor,,True
+479,user_479,30,45000,HR,invalid,Bangalore,poor,0,no
+480,user_480,,,it ,2020/12/01,Mumbai,3,,True
+481,U1481,25,120000.75,,2022-01-15,Delhi,excellent,3,no
+482,,60,,IT,invalid,,3,five,False
+483,U1483,-5,,Sales,2022-01-15,DELHI,4,five,
+484,U1484,45,,,15/02/2021,Mumbai,3,,False
+485,U1485,200,,HR,2020/12/01,,,10,
+486,U1486,60,₹50000,Finance,15/02/2021,Bangalore,,10,yes
+487,,25,₹50000,IT,2022-01-15,mumbai,1,,False
+488,,45,78000,,2022-01-15,,1,1,
+489,,45,120000.75,Sales,invalid,mumbai,3,,False
+490,user_490,-5,78000,it ,2020/12/01,Bangalore,3,five,True
+491,,200,,HR,2020/12/01,mumbai,poor,0,True
+492,,30,,Sales,15/02/2021,Bangalore,poor,1,
+493,user_493,-5,,it ,15/02/2021,Delhi,,10,
+494,,30,45000,HR,2022-01-15,,excellent,five,no
+495,U1495,18,45000,Finance,2022-01-15,,1,five,True
+496,,200,45000,Sales,15/02/2021,Delhi,2,3,False
+497,user_497,-5,78000,Finance,2022-01-15,mumbai,5,1,no
+498,U1498,unknown,25000,Finance,2022-01-15,Delhi,4,five,yes
+499,user_499,,78000,Finance,15/02/2021,Mumbai,1,1,False
+500,user_500,25,78000,HR,invalid,Bangalore,,3,
+501,user_501,unknown,25000,it ,2022-01-15,Delhi,poor,1,True
+502,,unknown,45000,IT,2022-01-15,DELHI,1,10,True
+503,,,,it ,2020/12/01,mumbai,2,-1,
+504,U1504,18,78000,Finance,invalid,mumbai,4,-1,False
+505,,60,,HR,,Mumbai,5,-1,no
+506,,45,45000,HR,invalid,DELHI,3,five,no
+507,U1507,18,45000,HR,invalid,Hyderabad,excellent,,yes
+508,U1508,unknown,78000,IT,2022-01-15,DELHI,5,five,False
+509,user_509,200,78000,HR,15/02/2021,DELHI,2,,
+510,user_510,unknown,78000,Finance,2022-01-15,Bangalore,poor,five,no
+511,user_511,200,₹50000,IT,2022-01-15,,4,1,False
+512,,45,,it ,invalid,mumbai,3,0,True
+513,user_513,60,120000.75,it ,2022-01-15,Hyderabad,poor,5,yes
+514,,-5,,HR,invalid,DELHI,3,10,no
+515,,25,78000,Finance,2022-01-15,mumbai,5,0,False
+516,U1516,unknown,45000,IT,,mumbai,5,1,
+517,,25,,Finance,invalid,DELHI,,-1,True
+518,U1518,18,,Finance,invalid,,3,5,False
+519,U1519,60,25000,HR,,,excellent,10,True
+520,,60,₹50000,it ,,,1,-1,
+521,user_521,unknown,25000,IT,,Bangalore,5,,
+522,,18,45000,Finance,2020/12/01,mumbai,poor,,no
+523,,18,,HR,invalid,mumbai,5,-1,False
+524,,200,,it ,2020/12/01,Delhi,1,five,True
+525,user_525,200,78000,IT,invalid,Hyderabad,5,1,no
+526,,25,25000,IT,2022-01-15,Delhi,,0,True
+527,,unknown,₹50000,IT,15/02/2021,Bangalore,poor,10,yes
+528,U1528,30,₹50000,it ,invalid,Bangalore,2,0,
+529,,45,,,2022-01-15,mumbai,2,10,no
+530,user_530,18,₹50000,HR,2020/12/01,Mumbai,4,-1,False
+531,U1531,-5,,Finance,2020/12/01,Mumbai,5,five,yes
+532,,18,45000,it ,15/02/2021,DELHI,3,3,
+533,,-5,78000,it ,,mumbai,1,,False
+534,,unknown,,Finance,,Hyderabad,,1,
+535,U1535,18,,HR,invalid,DELHI,1,0,True
+536,U1536,-5,45000,IT,2020/12/01,Mumbai,excellent,3,True
+537,,25,25000,HR,2020/12/01,DELHI,3,1,True
+538,user_538,30,,HR,15/02/2021,Delhi,1,1,
+539,,-5,45000,Sales,15/02/2021,Bangalore,1,0,yes
+540,U1540,30,78000,Sales,,Delhi,5,10,True
+541,,-5,45000,Finance,2020/12/01,Bangalore,excellent,10,no
+542,U1542,-5,25000,HR,invalid,mumbai,poor,5,True
+543,,45,,,15/02/2021,mumbai,4,3,
+544,,30,,HR,invalid,Delhi,excellent,-1,False
+545,,,78000,,,Delhi,2,5,
+546,user_546,25,,Sales,,mumbai,4,1,
+547,U1547,200,45000,HR,invalid,Delhi,1,,True
+548,,unknown,₹50000,HR,15/02/2021,Mumbai,5,10,no
+549,,18,45000,HR,invalid,DELHI,poor,-1,False
+550,user_550,25,₹50000,HR,invalid,Mumbai,4,,
+551,U1551,,25000,HR,2020/12/01,,1,1,False
+552,,60,45000,,invalid,DELHI,poor,10,no
+553,user_553,25,78000,HR,15/02/2021,Mumbai,5,3,
+554,user_554,-5,78000,Finance,,mumbai,4,10,no
+555,U1555,-5,,HR,,mumbai,1,5,False
+556,,45,,HR,15/02/2021,DELHI,,5,no
+557,user_557,60,120000.75,HR,2020/12/01,mumbai,4,five,True
+558,U1558,200,120000.75,it ,2022-01-15,Mumbai,3,0,False
+559,user_559,18,₹50000,Sales,invalid,,1,0,False
+560,,45,45000,Sales,invalid,Delhi,4,3,
+561,,25,45000,it ,,,5,,
+562,,,25000,it ,,Delhi,5,0,
+563,,,25000,HR,,DELHI,,1,no
+564,user_564,18,₹50000,Finance,2022-01-15,mumbai,4,-1,no
+565,,18,25000,it ,invalid,,3,3,yes
+566,,18,25000,it ,invalid,Mumbai,,-1,no
+567,U1567,25,,HR,2020/12/01,Bangalore,5,1,no
+568,user_568,200,45000,IT,2022-01-15,Bangalore,3,-1,no
+569,,18,,it ,2022-01-15,mumbai,1,,False
+570,user_570,,,,invalid,mumbai,poor,five,True
+571,user_571,,78000,it ,2022-01-15,Bangalore,poor,3,True
+572,,unknown,,HR,invalid,Delhi,5,-1,False
+573,user_573,,120000.75,Sales,2020/12/01,Bangalore,5,-1,False
+574,user_574,,25000,HR,2020/12/01,DELHI,5,five,True
+575,user_575,,45000,IT,15/02/2021,Delhi,,five,
+576,,60,,HR,,Delhi,poor,10,False
+577,U1577,,25000,HR,invalid,,4,3,False
+578,U1578,60,25000,HR,invalid,DELHI,excellent,1,yes
+579,user_579,45,78000,HR,15/02/2021,DELHI,1,-1,
+580,,unknown,120000.75,HR,15/02/2021,Hyderabad,2,-1,True
+581,,200,120000.75,IT,2022-01-15,Bangalore,excellent,1,
+582,,25,,Finance,invalid,mumbai,poor,10,no
+583,,18,78000,,invalid,Bangalore,3,5,False
+584,,-5,78000,,,,2,3,no
+585,,200,78000,HR,2022-01-15,Delhi,5,10,no
+586,user_586,25,78000,it ,2020/12/01,Mumbai,1,3,no
+587,U1587,-5,,IT,2020/12/01,Mumbai,poor,-1,True
+588,,unknown,₹50000,IT,2022-01-15,,5,-1,True
+589,U1589,30,,it ,2022-01-15,Mumbai,2,,no
+590,user_590,30,,it ,15/02/2021,Mumbai,5,5,
+591,,,78000,it ,15/02/2021,DELHI,,,
+592,user_592,60,,HR,invalid,mumbai,5,3,no
+593,,18,45000,HR,,Delhi,3,five,True
+594,user_594,45,,Finance,,Mumbai,5,five,False
+595,,25,78000,Finance,15/02/2021,mumbai,4,five,yes
+596,user_596,unknown,₹50000,HR,2020/12/01,Delhi,5,5,
+597,user_597,-5,45000,,,,poor,1,yes
+598,,45,45000,HR,15/02/2021,Mumbai,poor,10,yes
+599,,30,,IT,2022-01-15,Bangalore,excellent,-1,yes
+600,U1600,200,,,2020/12/01,Delhi,3,five,yes
+601,U1601,30,120000.75,Finance,,,excellent,,no
+602,,45,₹50000,Sales,invalid,Bangalore,4,5,yes
+603,user_603,200,,IT,2022-01-15,Bangalore,2,-1,
+604,user_604,45,78000,HR,2020/12/01,Bangalore,2,,True
+605,,,,Sales,2020/12/01,DELHI,3,5,False
+606,,30,,HR,,Bangalore,4,,yes
+607,user_607,-5,,Finance,invalid,mumbai,1,5,False
+608,,unknown,,,2020/12/01,Hyderabad,1,10,False
+609,,18,25000,it ,2022-01-15,mumbai,4,0,no
+610,user_610,18,,HR,2022-01-15,Delhi,4,0,False
+611,U1611,30,45000,Sales,2022-01-15,mumbai,1,,False
+612,,200,,HR,,Hyderabad,2,5,no
+613,,200,,IT,invalid,Hyderabad,3,3,
+614,,30,45000,IT,2022-01-15,,3,-1,False
+615,U1615,unknown,120000.75,,2020/12/01,,4,,no
+616,,-5,,IT,2020/12/01,Mumbai,excellent,10,True
+617,U1617,unknown,78000,it ,2022-01-15,Bangalore,poor,5,False
+618,user_618,25,120000.75,Finance,2022-01-15,,5,0,True
+619,,60,120000.75,it ,2022-01-15,Hyderabad,3,0,False
+620,U1620,,78000,,2022-01-15,Hyderabad,5,10,
+621,user_621,unknown,₹50000,IT,,Mumbai,1,5,False
+622,user_622,18,78000,Finance,2020/12/01,Hyderabad,,-1,False
+623,,18,₹50000,Finance,invalid,Mumbai,2,five,yes
+624,U1624,18,45000,,,Bangalore,3,10,no
+625,U1625,unknown,,it ,2020/12/01,Mumbai,,five,
+626,,,45000,HR,,,poor,1,True
+627,,,,IT,2022-01-15,DELHI,4,-1,yes
+628,,-5,,HR,15/02/2021,Mumbai,,0,False
+629,,18,,HR,2020/12/01,Bangalore,2,,False
+630,user_630,-5,78000,HR,,DELHI,,5,no
+631,,,45000,IT,,Mumbai,2,1,yes
+632,U1632,25,78000,HR,invalid,Hyderabad,5,10,False
+633,U1633,30,120000.75,it ,2020/12/01,DELHI,2,-1,False
+634,,-5,78000,HR,15/02/2021,,2,,no
+635,user_635,45,₹50000,it ,2020/12/01,mumbai,5,3,True
+636,,200,45000,it ,2022-01-15,Mumbai,3,1,
+637,user_637,,120000.75,Sales,2020/12/01,mumbai,3,,no
+638,user_638,30,45000,HR,,DELHI,3,,no
+639,,30,45000,IT,15/02/2021,Bangalore,5,0,True
+640,,18,120000.75,Sales,2022-01-15,Delhi,poor,-1,False
+641,U1641,unknown,25000,IT,2022-01-15,DELHI,excellent,10,False
+642,,18,78000,IT,2020/12/01,Mumbai,5,-1,yes
+643,U1643,30,₹50000,it ,,Delhi,5,-1,False
+644,U1644,,45000,,invalid,DELHI,,-1,yes
+645,user_645,25,,IT,2020/12/01,Delhi,poor,0,
+646,user_646,18,78000,IT,2020/12/01,Hyderabad,poor,0,no
+647,user_647,200,25000,IT,15/02/2021,Hyderabad,4,5,False
+648,,18,25000,it ,2020/12/01,Delhi,4,3,True
+649,U1649,200,120000.75,HR,15/02/2021,Delhi,4,-1,
+650,U1650,,45000,HR,2022-01-15,,poor,1,no
+651,U1651,60,45000,HR,15/02/2021,DELHI,1,,False
+652,,25,120000.75,Finance,2022-01-15,Delhi,,five,
+653,,45,120000.75,IT,2020/12/01,Delhi,poor,1,True
+654,user_654,30,,HR,,mumbai,,-1,True
+655,user_655,18,120000.75,Sales,2020/12/01,Delhi,excellent,-1,yes
+656,,200,,,2020/12/01,mumbai,1,five,True
+657,,60,120000.75,HR,2022-01-15,DELHI,excellent,five,yes
+658,U1658,200,,IT,invalid,Hyderabad,poor,-1,
+659,user_659,,120000.75,Sales,invalid,mumbai,5,10,
+660,U1660,30,,it ,2020/12/01,Delhi,excellent,five,False
+661,U1661,,78000,Sales,,mumbai,5,,True
+662,U1662,,,,invalid,mumbai,excellent,,no
+663,,45,78000,HR,2020/12/01,,1,,no
+664,,60,,HR,,Mumbai,poor,1,no
+665,,200,,Finance,invalid,Hyderabad,3,5,False
+666,U1666,45,,Sales,invalid,Delhi,poor,3,yes
+667,,,,,15/02/2021,,3,1,
+668,user_668,18,120000.75,IT,,Bangalore,5,3,no
+669,,18,25000,,,Mumbai,1,0,
+670,,-5,25000,HR,invalid,Delhi,poor,-1,False
+671,,30,,Finance,15/02/2021,Delhi,1,5,False
+672,user_672,,78000,it ,15/02/2021,,4,five,False
+673,,45,120000.75,Sales,invalid,Delhi,poor,,True
+674,user_674,200,₹50000,Finance,,Hyderabad,5,-1,no
+675,user_675,30,₹50000,HR,15/02/2021,Delhi,5,,False
+676,U1676,-5,25000,Finance,2022-01-15,Mumbai,,five,False
+677,,-5,,IT,invalid,,,0,False
+678,U1678,30,45000,,,Mumbai,5,3,no
+679,user_679,18,78000,HR,2020/12/01,,3,-1,False
+680,user_680,unknown,25000,HR,invalid,Hyderabad,,3,no
+681,,unknown,120000.75,Finance,2022-01-15,DELHI,3,-1,no
+682,,18,,Sales,,Bangalore,4,1,
+683,U1683,-5,,Sales,2022-01-15,mumbai,4,1,yes
+684,U1684,,120000.75,IT,2020/12/01,Mumbai,excellent,5,True
+685,user_685,30,120000.75,HR,invalid,mumbai,1,1,
+686,U1686,unknown,120000.75,HR,invalid,Bangalore,1,,yes
+687,U1687,60,78000,Finance,15/02/2021,Mumbai,,five,no
+688,,-5,45000,it ,invalid,Bangalore,2,10,no
+689,,60,120000.75,Sales,,,5,5,yes
+690,user_690,200,25000,it ,15/02/2021,Bangalore,poor,0,
+691,,45,120000.75,HR,2020/12/01,DELHI,poor,3,no
+692,,18,25000,,15/02/2021,Delhi,,five,True
+693,user_693,,45000,IT,2020/12/01,Hyderabad,,3,
+694,user_694,,,Sales,2020/12/01,Mumbai,2,-1,no
+695,U1695,25,,HR,invalid,DELHI,3,3,True
+696,,200,120000.75,HR,invalid,Bangalore,1,0,True
+697,,,45000,,15/02/2021,Hyderabad,2,3,yes
+698,,45,,it ,invalid,DELHI,3,-1,
+699,,25,₹50000,Sales,2022-01-15,mumbai,4,0,no
+700,,45,120000.75,it ,2020/12/01,,4,3,no
+701,user_701,,,IT,2022-01-15,Delhi,4,five,yes
+702,,200,78000,HR,2022-01-15,DELHI,1,3,
+703,U1703,30,45000,IT,15/02/2021,Hyderabad,1,1,True
+704,,200,25000,HR,,Hyderabad,poor,3,
+705,,45,,Sales,2020/12/01,,,10,
+706,U1706,18,78000,HR,15/02/2021,,,10,
+707,,unknown,120000.75,Finance,2020/12/01,Mumbai,3,-1,False
+708,U1708,unknown,78000,HR,2020/12/01,DELHI,3,five,yes
+709,user_709,,120000.75,,15/02/2021,DELHI,2,1,False
+710,,25,,,2022-01-15,Mumbai,excellent,five,False
+711,,60,,IT,15/02/2021,DELHI,poor,10,yes
+712,user_712,45,78000,it ,2020/12/01,DELHI,poor,,False
+713,,200,45000,it ,2022-01-15,,,10,no
+714,user_714,30,,it ,,mumbai,4,3,yes
+715,,-5,₹50000,IT,2022-01-15,Mumbai,poor,0,True
+716,user_716,60,,,2020/12/01,,3,,no
+717,,-5,120000.75,HR,,Hyderabad,,5,no
+718,,30,₹50000,HR,15/02/2021,Mumbai,poor,five,True
+719,user_719,-5,₹50000,Finance,invalid,,,1,False
+720,,25,₹50000,,invalid,Mumbai,4,3,
+721,,60,78000,Finance,invalid,,poor,0,
+722,,18,25000,Sales,invalid,mumbai,excellent,1,
+723,,,45000,IT,invalid,Mumbai,2,0,yes
+724,,200,120000.75,IT,,mumbai,4,0,False
+725,user_725,18,₹50000,IT,,Hyderabad,4,1,no
+726,user_726,45,78000,HR,,DELHI,3,0,
+727,U1727,,78000,Finance,invalid,Delhi,4,3,
+728,,unknown,45000,,2022-01-15,Mumbai,5,1,True
+729,U1729,45,120000.75,Finance,,Bangalore,2,five,True
+730,,,,,15/02/2021,mumbai,4,10,True
+731,,,₹50000,HR,,,4,1,True
+732,,unknown,,HR,2022-01-15,Hyderabad,,,
+733,,200,120000.75,,2022-01-15,Bangalore,excellent,10,no
+734,U1734,,₹50000,,15/02/2021,Bangalore,1,,no
+735,,30,25000,it ,2020/12/01,Delhi,5,0,yes
+736,user_736,-5,45000,Finance,invalid,Hyderabad,5,1,no
+737,,45,,HR,2020/12/01,Mumbai,2,-1,no
+738,,30,25000,HR,15/02/2021,,5,3,
+739,user_739,60,25000,,2020/12/01,Delhi,4,five,False
+740,U1740,60,120000.75,HR,15/02/2021,DELHI,excellent,-1,False
+741,,60,,HR,2022-01-15,DELHI,4,3,False
+742,,60,₹50000,Sales,2022-01-15,Bangalore,2,5,
+743,,18,45000,Sales,15/02/2021,Bangalore,4,,no
+744,,,120000.75,Finance,,Mumbai,3,,True
+745,U1745,200,78000,HR,,Hyderabad,4,-1,yes
+746,,25,25000,HR,2020/12/01,,,1,no
+747,user_747,unknown,45000,HR,2022-01-15,Delhi,5,10,
+748,U1748,-5,₹50000,IT,,Bangalore,4,-1,False
+749,,25,₹50000,,2020/12/01,DELHI,poor,10,False
+750,user_750,unknown,₹50000,HR,2020/12/01,Bangalore,4,3,False
+751,,18,,Sales,2022-01-15,Delhi,excellent,0,False
+752,user_752,60,120000.75,HR,2022-01-15,Hyderabad,5,5,
+753,,18,,Sales,2022-01-15,Delhi,4,3,yes
+754,U1754,,78000,Sales,15/02/2021,Bangalore,2,five,no
+755,U1755,200,120000.75,,15/02/2021,DELHI,5,1,yes
+756,U1756,25,120000.75,HR,invalid,mumbai,excellent,3,yes
+757,,-5,,it ,2020/12/01,Bangalore,poor,five,yes
+758,,unknown,,,,,2,5,True
+759,U1759,25,₹50000,HR,2022-01-15,Bangalore,poor,,False
+760,,200,,HR,15/02/2021,Bangalore,5,five,yes
+761,,30,,Finance,15/02/2021,mumbai,4,5,True
+762,user_762,,,HR,15/02/2021,Hyderabad,poor,3,no
+763,user_763,45,78000,HR,2022-01-15,mumbai,poor,five,False
+764,user_764,,,IT,,,2,5,no
+765,U1765,25,120000.75,it ,,Mumbai,1,10,yes
+766,,,78000,IT,invalid,Delhi,1,five,
+767,user_767,45,,,2020/12/01,Delhi,excellent,-1,yes
+768,user_768,60,120000.75,HR,2020/12/01,Hyderabad,,,yes
+769,,,,HR,2022-01-15,Hyderabad,4,0,False
+770,U1770,200,78000,it ,2022-01-15,Bangalore,,five,True
+771,,-5,120000.75,HR,,Mumbai,5,3,False
+772,,60,120000.75,IT,2020/12/01,mumbai,3,10,yes
+773,,unknown,,HR,invalid,Mumbai,4,10,no
+774,,45,,Finance,2022-01-15,Hyderabad,4,0,yes
+775,user_775,18,₹50000,IT,invalid,Mumbai,4,3,
+776,U1776,30,25000,Sales,15/02/2021,,poor,10,True
+777,,-5,,Finance,invalid,mumbai,3,5,yes
+778,user_778,200,,HR,,,3,five,yes
+779,,200,,HR,,Delhi,3,3,False
+780,user_780,30,45000,it ,2020/12/01,mumbai,1,5,True
+781,,200,₹50000,it ,2022-01-15,Bangalore,1,10,yes
+782,U1782,30,78000,HR,invalid,Hyderabad,4,-1,False
+783,,25,₹50000,HR,,Hyderabad,excellent,-1,True
+784,,unknown,,IT,,DELHI,3,3,yes
+785,,unknown,45000,,,Bangalore,excellent,-1,False
+786,U1786,30,₹50000,HR,2022-01-15,mumbai,5,3,yes
+787,,unknown,,Finance,invalid,Bangalore,excellent,1,no
+788,user_788,18,25000,HR,2020/12/01,Hyderabad,2,10,no
+789,U1789,25,₹50000,IT,,DELHI,,-1,yes
+790,U1790,,,HR,invalid,mumbai,excellent,1,no
+791,U1791,200,120000.75,it ,2022-01-15,Hyderabad,4,10,no
+792,user_792,25,120000.75,IT,invalid,Mumbai,,3,
+793,,200,,Finance,,Delhi,3,3,yes
+794,,45,120000.75,HR,,,,five,False
+795,U1795,18,120000.75,it ,2020/12/01,Bangalore,3,1,True
+796,U1796,200,25000,Sales,,Hyderabad,excellent,five,False
+797,U1797,-5,₹50000,HR,invalid,mumbai,excellent,0,no
+798,,45,25000,,,Bangalore,excellent,1,False
+799,,200,,,,Mumbai,4,0,no
+800,U1800,-5,25000,Finance,,,,1,False
+801,U1801,60,₹50000,Sales,,Mumbai,5,1,
+802,U1802,-5,78000,IT,,Mumbai,3,1,True
+803,,200,78000,Sales,2020/12/01,,excellent,five,
+804,user_804,25,78000,,2020/12/01,mumbai,4,,False
+805,,200,,HR,15/02/2021,Delhi,4,,False
+806,,25,120000.75,,2020/12/01,Bangalore,5,-1,False
+807,,18,₹50000,HR,,Bangalore,5,5,no
+808,,200,,it ,15/02/2021,,2,five,True
+809,,25,,it ,,Mumbai,2,0,yes
+810,user_810,60,,IT,,Bangalore,1,,
+811,user_811,60,,Sales,2020/12/01,,3,10,no
+812,,,,HR,invalid,mumbai,4,3,True
+813,,-5,₹50000,Finance,2020/12/01,DELHI,5,5,no
+814,user_814,-5,78000,Sales,15/02/2021,DELHI,excellent,five,False
+815,,18,,,,Hyderabad,poor,0,yes
+816,U1816,200,120000.75,HR,,Delhi,excellent,5,yes
+817,user_817,18,45000,HR,invalid,Delhi,5,0,no
+818,,200,,,,mumbai,4,10,False
+819,,,,IT,15/02/2021,Bangalore,5,1,False
+820,,unknown,₹50000,IT,15/02/2021,DELHI,3,3,yes
+821,,45,25000,HR,15/02/2021,Delhi,3,,no
+822,,60,,Finance,,mumbai,3,3,no
+823,user_823,-5,45000,Finance,invalid,Hyderabad,excellent,0,True
+824,U1824,18,25000,IT,invalid,Hyderabad,1,10,False
+825,U1825,-5,45000,HR,invalid,Mumbai,excellent,,True
+826,user_826,unknown,78000,,,,5,3,yes
+827,user_827,25,,,2022-01-15,Delhi,1,3,False
+828,U1828,18,25000,IT,2020/12/01,Hyderabad,1,3,no
+829,,,45000,HR,2020/12/01,mumbai,2,1,True
+830,,60,45000,IT,invalid,Delhi,,5,False
+831,U1831,18,25000,Finance,15/02/2021,Bangalore,4,5,False
+832,U1832,unknown,25000,,invalid,Mumbai,3,,
+833,,unknown,,,,Delhi,3,10,no
+834,,45,,,2022-01-15,Mumbai,2,0,True
+835,,unknown,,Sales,invalid,DELHI,2,,True
+836,,unknown,78000,HR,2022-01-15,Mumbai,2,10,False
+837,U1837,200,,it ,15/02/2021,Hyderabad,poor,-1,True
+838,,unknown,45000,it ,invalid,Mumbai,excellent,5,no
+839,U1839,30,,Finance,2020/12/01,,poor,five,True
+840,,unknown,78000,IT,invalid,Delhi,5,10,
+841,,45,,,invalid,,4,-1,no
+842,,25,45000,Sales,2022-01-15,Delhi,excellent,-1,yes
+843,U1843,45,78000,HR,15/02/2021,Bangalore,excellent,1,False
+844,U1844,25,₹50000,Finance,2020/12/01,Bangalore,5,-1,False
+845,,,78000,HR,invalid,Delhi,1,,yes
+846,,60,,it ,2020/12/01,,4,1,no
+847,,45,,it ,2020/12/01,Mumbai,2,five,False
+848,,-5,45000,it ,15/02/2021,Delhi,4,0,True
+849,U1849,unknown,120000.75,HR,2022-01-15,Mumbai,4,0,True
+850,,25,,,2020/12/01,Mumbai,2,-1,
+851,user_851,18,45000,Finance,15/02/2021,,excellent,1,
+852,user_852,45,,,,DELHI,4,0,True
+853,,unknown,78000,HR,,,,5,yes
+854,U1854,45,,,,mumbai,excellent,5,
+855,U1855,45,25000,it ,2020/12/01,Hyderabad,2,1,no
+856,user_856,30,78000,,,Mumbai,2,5,
+857,,45,,Sales,,mumbai,1,1,False
+858,U1858,-5,,Sales,15/02/2021,Delhi,5,five,
+859,user_859,60,₹50000,IT,2022-01-15,Bangalore,poor,five,True
+860,user_860,25,,HR,invalid,mumbai,3,0,False
+861,,25,₹50000,Sales,2020/12/01,Mumbai,5,1,False
+862,,25,,HR,,Hyderabad,1,5,no
+863,user_863,unknown,45000,HR,,Hyderabad,poor,five,yes
+864,,30,,Finance,invalid,DELHI,3,1,
+865,,25,₹50000,,2020/12/01,Delhi,,3,no
+866,user_866,30,45000,Finance,2020/12/01,,1,3,no
+867,U1867,60,78000,IT,2020/12/01,DELHI,poor,3,True
+868,,200,25000,IT,,Delhi,3,10,False
+869,U1869,,25000,it ,15/02/2021,Hyderabad,3,0,no
+870,U1870,unknown,120000.75,IT,15/02/2021,Mumbai,1,five,
+871,U1871,,₹50000,Finance,2020/12/01,Bangalore,poor,,no
+872,user_872,unknown,45000,HR,15/02/2021,Hyderabad,1,5,yes
+873,U1873,unknown,,it ,2022-01-15,mumbai,3,1,no
+874,U1874,30,25000,,15/02/2021,Hyderabad,,10,True
+875,,60,₹50000,HR,invalid,Delhi,4,5,True
+876,,,78000,IT,,Mumbai,5,,
+877,U1877,30,,HR,2022-01-15,Bangalore,3,3,yes
+878,U1878,60,120000.75,,2020/12/01,Hyderabad,2,,True
+879,user_879,30,120000.75,Finance,2022-01-15,Hyderabad,,5,no
+880,,25,₹50000,IT,2022-01-15,DELHI,5,,
+881,U1881,45,45000,Sales,2020/12/01,Delhi,4,-1,False
+882,,200,25000,,invalid,Hyderabad,,5,
+883,,200,,,invalid,,4,10,yes
+884,U1884,,25000,Sales,,DELHI,excellent,-1,yes
+885,,18,120000.75,it ,2022-01-15,,5,1,True
+886,user_886,-5,,Sales,invalid,Delhi,5,0,True
+887,user_887,45,78000,IT,2022-01-15,,2,1,no
+888,user_888,45,120000.75,Finance,15/02/2021,,poor,,no
+889,U1889,45,45000,HR,2020/12/01,Mumbai,1,1,yes
+890,U1890,25,78000,HR,invalid,DELHI,1,10,True
+891,U1891,30,78000,HR,15/02/2021,Mumbai,4,five,False
+892,user_892,unknown,25000,HR,2020/12/01,Delhi,5,3,True
+893,user_893,18,,HR,invalid,mumbai,excellent,-1,True
+894,,,78000,,15/02/2021,Delhi,1,5,
+895,,200,,HR,2022-01-15,Hyderabad,5,1,yes
+896,U1896,45,₹50000,HR,2020/12/01,mumbai,2,-1,
+897,,25,,HR,,Bangalore,1,5,no
+898,,45,78000,Sales,invalid,Delhi,3,10,yes
+899,U1899,30,25000,Finance,invalid,mumbai,1,1,yes
+900,U1900,30,45000,Sales,2022-01-15,mumbai,poor,1,no
+901,user_901,30,78000,it ,invalid,,excellent,1,False
+902,,45,78000,it ,,Bangalore,excellent,,
+903,,25,,it ,invalid,Hyderabad,1,5,
+904,,60,,,invalid,Mumbai,4,-1,
+905,U1905,30,,Sales,2020/12/01,Hyderabad,poor,five,False
+906,,200,,Sales,2022-01-15,Hyderabad,,five,True
+907,user_907,60,120000.75,it ,,Hyderabad,5,,False
+908,,unknown,,Sales,,Bangalore,4,10,
+909,U1909,60,25000,IT,,Hyderabad,3,10,False
+910,user_910,30,78000,it ,2022-01-15,Delhi,3,,False
+911,,60,,Sales,invalid,Delhi,excellent,,False
+912,U1912,60,₹50000,Finance,15/02/2021,DELHI,1,,True
+913,,18,₹50000,HR,15/02/2021,Bangalore,4,3,
+914,,45,120000.75,,,Mumbai,1,-1,False
+915,U1915,,120000.75,HR,2022-01-15,Delhi,5,1,False
+916,U1916,-5,,Sales,,Bangalore,5,0,no
+917,,-5,120000.75,IT,invalid,,,0,False
+918,user_918,unknown,120000.75,Finance,15/02/2021,Hyderabad,1,,False
+919,U1919,60,78000,HR,,Hyderabad,1,5,yes
+920,,30,₹50000,HR,,mumbai,,3,False
+921,user_921,30,45000,IT,15/02/2021,Mumbai,2,-1,False
+922,,60,78000,it ,2022-01-15,Delhi,excellent,10,
+923,user_923,-5,45000,IT,invalid,Bangalore,5,0,yes
+924,user_924,25,45000,Sales,invalid,Delhi,4,3,no
+925,,,25000,Finance,2022-01-15,Delhi,3,0,
+926,,18,,HR,2020/12/01,Hyderabad,1,five,
+927,user_927,18,₹50000,,15/02/2021,Hyderabad,1,3,False
+928,,-5,₹50000,IT,15/02/2021,mumbai,,-1,False
+929,U1929,200,25000,it ,,mumbai,5,10,False
+930,user_930,60,78000,Sales,15/02/2021,mumbai,2,10,no
+931,user_931,18,,,2022-01-15,Mumbai,,3,
+932,,18,120000.75,it ,2020/12/01,Hyderabad,2,3,
+933,,45,,HR,2020/12/01,,5,-1,False
+934,U1934,18,,Finance,2022-01-15,mumbai,1,1,yes
+935,user_935,45,₹50000,IT,2020/12/01,Delhi,poor,-1,True
+936,U1936,45,78000,Sales,invalid,mumbai,2,0,yes
+937,,60,45000,IT,15/02/2021,,4,1,
+938,U1938,200,120000.75,Finance,2020/12/01,mumbai,excellent,1,yes
+939,,-5,25000,,15/02/2021,Mumbai,5,-1,True
+940,user_940,,25000,Finance,15/02/2021,,1,5,
+941,,45,,Sales,,Delhi,4,10,False
+942,U1942,unknown,,HR,2022-01-15,,poor,five,no
+943,,25,,Finance,invalid,Delhi,excellent,-1,False
+944,,-5,45000,HR,15/02/2021,Bangalore,2,3,no
+945,,200,120000.75,HR,invalid,DELHI,poor,five,False
+946,,200,₹50000,HR,15/02/2021,Bangalore,5,3,False
+947,,60,,,,Hyderabad,1,10,no
+948,U1948,unknown,,Sales,15/02/2021,Delhi,poor,,no
+949,,18,,HR,15/02/2021,Hyderabad,excellent,3,False
+950,,60,,it ,,Hyderabad,2,0,
+951,,unknown,45000,Finance,invalid,Delhi,4,,False
+952,user_952,60,25000,HR,2022-01-15,mumbai,poor,five,True
+953,,200,₹50000,,15/02/2021,Mumbai,poor,-1,False
+954,U1954,-5,₹50000,Sales,invalid,DELHI,excellent,-1,no
+955,,25,₹50000,Sales,,Bangalore,1,3,no
+956,,60,₹50000,HR,,Hyderabad,1,3,no
+957,U1957,18,25000,HR,,Bangalore,excellent,0,yes
+958,,25,45000,it ,15/02/2021,Hyderabad,5,,yes
+959,,-5,45000,,2020/12/01,,excellent,5,
+960,user_960,18,45000,Finance,,mumbai,5,,True
+961,,30,,HR,15/02/2021,Delhi,,3,
+962,,18,,HR,2022-01-15,mumbai,1,five,no
+963,,60,25000,,invalid,Bangalore,3,,no
+964,user_964,30,25000,it ,2022-01-15,,1,-1,no
+965,,60,78000,HR,,Delhi,poor,-1,no
+966,user_966,-5,₹50000,Sales,invalid,Mumbai,2,3,True
+967,U1967,45,120000.75,Sales,,Mumbai,excellent,,
+968,,unknown,25000,it ,15/02/2021,,2,5,
+969,user_969,-5,,Sales,,DELHI,poor,1,yes
+970,user_970,unknown,45000,,2020/12/01,Delhi,,5,yes
+971,,-5,120000.75,HR,,Hyderabad,4,10,
+972,,25,25000,Sales,2022-01-15,mumbai,3,-1,yes
+973,,-5,78000,Finance,2022-01-15,DELHI,1,1,False
+974,U1974,60,45000,Sales,,Delhi,1,0,True
+975,,60,,,15/02/2021,,excellent,5,False
+976,user_976,18,120000.75,Finance,invalid,mumbai,poor,3,True
+977,,,₹50000,HR,2022-01-15,Bangalore,,10,no
+978,,30,,Sales,invalid,Bangalore,3,3,True
+979,,-5,45000,it ,,Delhi,5,0,yes
+980,,25,25000,HR,2020/12/01,Hyderabad,4,five,False
+981,U1981,-5,78000,,,mumbai,1,,
+982,user_982,-5,120000.75,HR,2022-01-15,,poor,five,
+983,user_983,-5,120000.75,Sales,,,3,1,True
+984,user_984,-5,78000,HR,,,excellent,-1,False
+985,,60,,HR,15/02/2021,Delhi,poor,five,yes
+986,,18,,Finance,15/02/2021,,2,-1,False
+987,,unknown,45000,HR,2020/12/01,mumbai,excellent,3,
+988,U1988,25,120000.75,HR,2022-01-15,,3,five,True
+989,user_989,,120000.75,HR,,Bangalore,poor,10,no
+990,U1990,200,,Sales,15/02/2021,Hyderabad,,-1,False
+991,U1991,45,,HR,,mumbai,,-1,yes
+992,,18,,it ,2020/12/01,Mumbai,excellent,3,
+993,,,,Sales,2022-01-15,,1,5,
+994,,unknown,120000.75,it ,invalid,Mumbai,poor,-1,True
+995,,60,₹50000,HR,15/02/2021,DELHI,2,five,
+996,U1996,,,IT,15/02/2021,Mumbai,,5,no
+997,user_997,unknown,25000,HR,invalid,Mumbai,3,5,True
+998,U1998,-5,25000,,15/02/2021,Bangalore,1,0,True
+999,,30,45000,HR,2022-01-15,Hyderabad,excellent,five,no
